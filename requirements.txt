@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+transformers
+torch
+streamlit
+matplotlib
+seaborn
+nltk
+spacy
+wordcloud
+accelerate>=0.21.0
+librosa
