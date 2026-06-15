@@ -29,7 +29,7 @@ AICTE_ML/
 ## How to Run Locally
 
 ### 1. Setup Environment
-```bash
+Cbash
 pip install -r requirements.txt
 python -m nltk.downloader punkt stopwords punkt_tab
 ```
